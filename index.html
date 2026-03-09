@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartNet Maroc - Offres Internet 2026</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <style>
+        :root {
+            --sn-blue: #0076a3; --sn-red: #e31e24;
+            --sn-light-blue: #00befa; --dark: #232323; --light: #f8f9fa; --white: #ffffff;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Roboto', sans-serif; background: var(--light); color: var(--dark); transition: 0.3s; }
+        body.rtl { direction: rtl; font-family: 'Cairo', sans-serif; }
+
+        header { background: var(--white); box-shadow: 0 4px 15px rgba(0,0,0,0.1); position: sticky; top: 0; z-index: 1000; border-bottom: 4px solid var(--sn-blue); }
+        .nav-container { display: flex; justify-content: space-between; align-items: center; padding: 10px 5%; }
+        .logo-img { height: 70px; width: auto; object-fit: contain; }
+        
+        .lang-switch button { border: 2px solid #ddd; padding: 8px 16px; cursor: pointer; border-radius: 25px; background: white; font-weight: bold; margin: 0 5px; transition: 0.3s; }
+        .lang-switch button.active { background: var(--sn-blue); color: white; border-color: var(--sn-blue); }
+
+        .hero { background: linear-gradient(135deg, var(--sn-blue), var(--sn-light-blue)); color: white; padding: 60px 20px; text-align: center; }
+        .hero h1 { font-size: 2.8rem; margin-bottom: 10px; }
+
+        .container { max-width: 1200px; margin: 40px auto; padding: 0 20px; }
+        .section-header { display: flex; align-items: center; gap: 15px; margin-bottom: 30px; border-bottom: 3px solid #ddd; padding-bottom: 15px; }
+        .section-header img { height: 45px; }
+
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 30px; margin-bottom: 60px; }
+        
+        .card { background: var(--white); border-radius: 20px; overflow: hidden; box-shadow: 0 8px 25px rgba(0,0,0,0.1); transition: 0.4s; border: 1px solid #eee; text-align: center; }
+        .card:hover { transform: translateY(-12px); }
+        .card-img img { width: 100%; height: auto; display: block; transition: 0.5s; }
+        .card:hover .card-img img { transform: scale(1.05); }
+        
+        .card-body { padding: 25px; }
+        .price-tag { font-size: 2rem; font-weight: 900; color: var(--sn-red); margin: 15px 0; }
+        
+        .btn-order { display: block; background: var(--sn-blue); color: white; padding: 15px; text-decoration: none; border-radius: 12px; font-weight: bold; transition: 0.3s; }
+        .btn-order:hover { background: var(--sn-red); transform: scale(1.02); }
+
+        footer { background: var(--dark); color: white; padding: 50px 5%; text-align: center; border-top: 5px solid var(--sn-red); }
+        .footer-contacts { display: flex; justify-content: center; gap: 25px; flex-wrap: wrap; margin-top: 25px; }
+        .contact-link { color: white; text-decoration: none; background: rgba(255,255,255,0.1); padding: 12px 30px; border-radius: 50px; display: flex; align-items: center; gap: 10px; }
+    </style>
+</head>
+<body id="mainBody">
+
+    <header>
+        <div class="nav-container">
+            <div class="logo">
+                <img src="image/logo.jpg.png" alt="SmartNet Maroc Logo" class="logo-img">
+            </div>
+            <div class="lang-switch">
+                <button onclick="changeLang('ar')" id="arBtn">العربية</button>
+                <button onclick="changeLang('fr')" id="frBtn" class="active">FR</button>
+                <button onclick="changeLang('zgh')" id="zghBtn">ⵜⴰⵎⴰⵣⵉⵖⵜ</button>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <h1 data-key="h_title">SmartNet Maroc</h1>
+        <p data-key="h_desc">Les meilleures solutions Internet au Maroc</p>
+    </section>
+
+    <div class="container">
+        
+        <div class="section-header">
+            <img src="image/logo.jpg.name.jpg"https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Maroc_Telecom_logo.svg/512px-Maroc_Telecom_logo.svg.png" alt="IAM">
+            <h2 data-key="iam_title">Maroc Telecom</h2>
+        </div>
+        <div class="grid">
+            <div class="card">
+                <div class="card-img"><img src="image/fiber-iam.jpg" alt="Fibre IAM"></div>
+                <div class="card-body">
+                    <h3 data-key="f_100">Fibre Optique 100 Mbps</h3>
+                    <div class="price-tag">449 DH <small>/mois</small></div>
+                    <a href="https://wa.me/212660201189?text=طلب_فايبر_اتصالات" class="btn-order" data-key="buy">Commander</a>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-img"><img src="image/adsl-iam.jpg" alt="ADSL IAM"></div>
+                <div class="card-body">
+                    <h3 data-key="adsl">ADSL Jusqu'à 20 Mbps</h3>
+                    <div class="price-tag">199 DH <small>/mois</small></div>
+                    <a href="https://wa.me/212660201189?text=طلب_ADSL_اتصالات" class="btn-order" data-key="buy">Commander</a>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-img"><img src="image/iam-4g-box-no-price.jpg" alt="4G Box IAM"></div>
+                <div class="card-body">
+                    <h3 data-key="box_4g_iam">4G Box Internet</h3>
+                    <div style="height: 55px;"></div>
+                    <a href="https://wa.me/212660201189?text=طلب_4G_Box_اتصالات" class="btn-order" data-key="buy">Commander</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="section-header">
+            <img src="image/logo.jpg.png.orange.webp" alt="Orange">
+            <h2 data-key="orange_title">Orange Maroc</h2>
+        </div>
+        <div class="grid">
+            <div class="card">
+                <div class="card-img"><img src="image/image/fiber-orange.jpg" alt="Fibre Orange"></div>
+                <div class="card-body">
+                    <h3 data-key="f_orange">Fibre Orange 100 Mbps</h3>
+                    <div class="price-tag">449 DH <small>/mois</small></div>
+                    <a href="https://wa.me/212660201189?text=طلب_فايبر_أورنج" class="btn-order" data-key="buy">Commander</a>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-img"><img src="image/imagedarbox-orange.jpg" alt="Dar Box Orange"></div>
+                <div class="card-body">
+                    <h3 data-key="db_4g">Dar Box 4G Unlimited</h3>
+                    <div class="price-tag">199 DH <small>/mois</small></div>
+                    <a href="https://wa.me/212660201189?text=طلب_دار_بوكس_أورنج" class="btn-order" data-key="buy">Commander</a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>© 2026 SmartNet Maroc - All Rights Reserved</p>
+        <div class="footer-contacts">
+            <a href="https://wa.me/212660201189" class="contact-link"><i class="fab fa-whatsapp"></i> +212 660 201 189</a>
+            <a href="mailto:abdofidu.5@gmail.com" class="contact-link"><i class="fas fa-envelope"></i> abdofidu.5@gmail.com</a>
+        </div>
+    </footer>
+
+    <script>
+        const langData = {
+            'fr': {
+                'h_title': 'SmartNet Maroc', 'h_desc': 'Les meilleures solutions Internet au Maroc',
+                'iam_title': 'Maroc Telecom', 'orange_title': 'Orange Maroc',
+                'f_100': 'Fibre Optique 100 Mbps', 'adsl': 'ADSL Jusqu\'à 20 Mbps', 'box_4g_iam': '4G Box Internet',
+                'f_orange': 'Fibre Orange 100 Mbps', 'db_4g': 'Dar Box 4G Unlimited', 'buy': 'Commander'
+            },
+            'ar': {
+                'h_title': 'سمارت نت المغرب', 'h_desc': 'أفضل حلول الإنترنيت في المغرب',
+                'iam_title': 'اتصالات المغرب', 'orange_title': 'أورنج المغرب',
+                'f_100': 'فايبر أوبتيك 100 ميجا', 'adsl': 'ADSL حتى 20 ميجا', 'box_4g_iam': '4G Box إنترنت',
+                'f_orange': 'فايبر أورنج 100 ميجا', 'db_4g': 'دار بوكس 4G غير محدود', 'buy': 'اطلب الآن'
+            },
+            'zgh': {
+                'h_title': 'ⵙⵎⴰⵔⵜ ⵏⴻⵜ ⵍⵎⵖⵔⵉⴱ', 'h_desc': 'ⵜⵉⵏⵉⵢⵉⵏ ⵏ ⵉⵏⵜⴻⵔⵏⴻⵜ ⴳ ⵍⵎⵖⵔⵉⴱ',
+                'iam_title': 'ⵉⵜⵉⵚⴰⵍⴰⵜ ⵍⵎⵖⵔⵉⴱ', 'orange_title': 'ⴰⵡⵔⴰⵏⵊ ⵍⵎⵖⵔⵉⴱ',
+                'f_100': 'ⴼⴰⵢⴱⵔ 100 ⵎⵉⴳⴰ', 'adsl': 'ADSL ⵜⴰⴷⴷⴰⵔⵜ', 'box_4g_iam': '4G Box',
+                'f_orange': 'ⴼⴰⵢⴱⵔ ⴰⵡⵔⴰⵏⵊ 100 ⵎⵉⴳⴰ', 'db_4g': 'ⴷⴰⵔ ⴱⵓⴽⵙ 4G', 'buy': 'ⴰⴷⴻⵔ ⴷⵖⵉ'
+            }
+        };
+
+        function changeLang(lang) {
+            document.getElementById('mainBody').className = (lang === 'ar') ? 'rtl' : '';
+            document.querySelectorAll('[data-key]').forEach(el => {
+                el.textContent = langData[lang][el.getAttribute('data-key')];
+            });
+            document.querySelectorAll('.lang-switch button').forEach(btn => btn.classList.remove('active'));
+            document.getElementById(lang + 'Btn').classList.add('active');
+        }
+    </script>
+</body>
+</html>
